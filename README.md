@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0260-single-number-iii](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0260-single-number-iii) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
+| [0322-coin-change](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0416-partition-equal-subset-sum](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0435-non-overlapping-intervals) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0198-house-robber) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
+| [0322-coin-change](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0678-valid-parenthesis-string) |
@@ -318,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0207-course-schedule) |
 | [0301-remove-invalid-parentheses](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0301-remove-invalid-parentheses) |
+| [0322-coin-change](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0322-coin-change) |
 ## Graph Theory
 |  |
 | ------- |
@@ -391,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [1049-last-stone-weight-ii](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
@@ -398,4 +402,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [1049-last-stone-weight-ii](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/1049-last-stone-weight-ii) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
