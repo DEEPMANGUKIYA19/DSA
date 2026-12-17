@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0455-assign-cookies) |
+| [0494-target-sum](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0496-next-greater-element-i) |
 | [0502-ipo](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0502-ipo) |
 | [0621-task-scheduler](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0621-task-scheduler) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0093-restore-ip-addresses](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0093-restore-ip-addresses) |
 | [0140-word-break-ii](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0140-word-break-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0301-remove-invalid-parentheses) |
+| [0494-target-sum](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0494-target-sum) |
 ## Two Pointers
 |  |
 | ------- |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0435-non-overlapping-intervals) |
+| [0494-target-sum](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0494-target-sum) |
 | [0678-valid-parenthesis-string](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0931-minimum-falling-path-sum](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0931-minimum-falling-path-sum) |
@@ -396,11 +399,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0322-coin-change](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
 |  |
