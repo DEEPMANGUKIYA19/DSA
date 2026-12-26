@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0368-largest-divisible-subset) |
 | [1248-count-number-of-nice-subarrays](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1486-xor-operation-in-an-array](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/1486-xor-operation-in-an-array) |
@@ -440,4 +441,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0300-longest-increasing-subsequence) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
