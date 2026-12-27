@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0502-ipo](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0502-ipo) |
 | [0518-coin-change-ii](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0518-coin-change-ii) |
 | [0621-task-scheduler](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0621-task-scheduler) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0692-top-k-frequent-words](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0692-top-k-frequent-words) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0846-hand-of-straights](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0846-hand-of-straights) |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0518-coin-change-ii) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0931-minimum-falling-path-sum](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0931-minimum-falling-path-sum) |
@@ -316,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Segment Tree
 |  |
 | ------- |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [3525-find-x-value-of-array-ii](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/3525-find-x-value-of-array-ii) |
 ## Trie
 |  |
@@ -444,8 +447,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0300-longest-increasing-subsequence) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0673-number-of-longest-increasing-subsequence) |
 ## Brainteaser
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0319-bulb-switcher) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0673-number-of-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
