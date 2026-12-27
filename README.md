@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1486-xor-operation-in-an-array](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/1486-xor-operation-in-an-array) |
 | [3525-find-x-value-of-array-ii](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/3525-find-x-value-of-array-ii) |
+| [3894-traffic-signal-color](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2262-total-appeal-of-a-string](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -310,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/2558-take-gifts-from-the-richest-pile) |
+| [3894-traffic-signal-color](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/3894-traffic-signal-color) |
 ## Segment Tree
 |  |
 | ------- |
