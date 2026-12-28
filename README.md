@@ -197,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-minimum-falling-path-sum](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0931-minimum-falling-path-sum) |
 | [1048-longest-string-chain](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/1049-last-stone-weight-ii) |
+| [1143-longest-common-subsequence](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/1143-longest-common-subsequence) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/1463-cherry-pickup-ii) |
 | [2262-total-appeal-of-a-string](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/2262-total-appeal-of-a-string) |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0692-top-k-frequent-words](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0692-top-k-frequent-words) |
 | [1048-longest-string-chain](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/1048-longest-string-chain) |
+| [1143-longest-common-subsequence](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/1143-longest-common-subsequence) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2262-total-appeal-of-a-string](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -456,4 +458,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0673-number-of-longest-increasing-subsequence) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
