@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0070-climbing-stairs) |
+| [0115-distinct-subsequences](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0115-distinct-subsequences) |
 | [0120-triangle](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0022-generate-parentheses) |
 | [0076-minimum-window-substring](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0076-minimum-window-substring) |
 | [0093-restore-ip-addresses](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0093-restore-ip-addresses) |
+| [0115-distinct-subsequences](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0115-distinct-subsequences) |
 | [0140-word-break-ii](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0140-word-break-ii) |
 | [0242-valid-anagram](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/DEEPMANGUKIYA19/DSA/tree/master/0301-remove-invalid-parentheses) |
